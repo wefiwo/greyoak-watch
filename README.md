@@ -1,5 +1,5 @@
 # 灰橡守望 GREYOAK WATCH
 
-中世紀像素風塔防遊戲試玩版（h40）。
+中世紀像素風塔防遊戲試玩版（h41）。
 
 遊玩網址：https://wefiwo.github.io/greyoak-watch/
